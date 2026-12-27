@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abogado en Pichilemu | Defensa Penal, Familia y Asesoría Jurídica</title>
+  <meta name="description" content="Abogado en Pichilemu. Defensa penal, derecho de familia, casos humanos, defensa de personas y asesoría inmobiliaria, civil y comercial. Atención presencial y online.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+
+
+
+
+
+
+  <!-- SEO Básico -->
+  <title>Abogado en Pichilemu | Defensa Penal, Familia y Asesoría Jurídica</title>
+  <meta name="description" content="Abogado en Pichilemu con atención presencial y online. Defensa penal, derecho de familia, casos humanos, defensa de personas y asesoría inmobiliaria, civil y comercial.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="geo.region" content="CL-LI">
+  <meta name="geo.placename" content="Pichilemu">
+  <meta name="geo.position" content="-34.3875;-72.0028">
+  <meta name="ICBM" content="-34.3875, -72.0028">
+  <link rel="canonical" href="https://abogadoenpichilemu.cl/">
+
+  <!-- Open Graph (WhatsApp, Facebook, LinkedIn) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="Abogado en Pichilemu">
+  <meta property="og:title" content="Abogado en Pichilemu | Defensa Penal, Familia y Asesoría Jurídica">
+  <meta property="og:description" content="Defensa firme, criterio humano y respaldo legal en Pichilemu. Atención confidencial, presencial y online.">
+  <meta property="og:url" content="https://abogadoenpichilemu.cl/">
+  <meta property="og:image" content="https://abogadoenpichilemu.cl/og-abogado-pichilemu.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Abogado en Pichilemu - Balanza de la ley y asesoría jurídica">
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Abogado en Pichilemu | Defensa Penal, Familia y Asesoría Jurídica">
+  <meta name="twitter:description" content="Representación directa en causas penales, familia, casos humanos y protección patrimonial en Pichilemu.">
+  <meta name="twitter:image" content="https://abogadoenpichilemu.cl/og-abogado-pichilemu.jpg">
+
+
+
+
+
+  <style>
+    :root {
+      --bg-primary: #FCF6F5;
+      --bg-secondary: #F5EAE8;
+      --surface-card: #FFFFFF;
+      --navy: #1B263B;
+      --navy-hover: #131B2A;
+      --bronze: #B08D57;
+      --bronze-hover: #967543;
+      --text-main: #242B35;
+      --text-muted: #4A5360;
+      --border-soft: #E8D9D6;
+      --nav-height: 74px;
+      --radius-card: 12px;
+      --radius-btn: 8px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+      font-size: 18px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .font-serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+    }
+
+    /* Navbar */
+    .site-nav {
+      height: var(--nav-height);
+      background-color: rgba(252, 246, 245, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-soft);
+      z-index: 1030;
+    }
+
+    .brand-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.1;
+    }
+
+    .nav-link-custom {
+      color: var(--navy) !important;
+      font-weight: 500;
+      font-size: 0.98rem;
+      padding: 0.5rem 0.9rem !important;
+      position: relative;
+      transition: color 0.2s ease;
+    }
+
+    .nav-link-custom::after {
+      content: '';
+      position: absolute;
+      left: 0.9rem;
+      right: 0.9rem;
+      bottom: 0.25rem;
+      height: 1.5px;
+      background-color: var(--bronze);
+      transform: scaleX(0);
+      transition: transform 0.25s ease;
+      transform-origin: center;
+    }
+
+    .nav-link-custom:hover {
+      color: var(--bronze) !important;
+    }
+
+    .nav-link-custom:hover::after {
+      transform: scaleX(1);
+    }
+
+    /* Botones */
+    .btn-primary-navy {
+      background-color: var(--navy);
+      color: #FFFFFF;
+      border: 1.5px solid var(--navy);
+      border-radius: var(--radius-btn);
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 0.72rem 1.4rem;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary-navy:hover {
+      background-color: var(--navy-hover);
+      border-color: var(--navy-hover);
+      color: #FFFFFF;
+      transform: translateY(-1px);
+    }
+
+    .btn-outline-navy {
+      background-color: transparent;
+      color: var(--navy);
+      border: 1.5px solid var(--navy);
+      border-radius: var(--radius-btn);
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 0.72rem 1.4rem;
+      transition: all 0.2s ease;
+    }
+
+    .btn-outline-navy:hover {
+      background-color: var(--navy);
+      color: #FFFFFF;
+      transform: translateY(-1px);
+    }
+
+    .btn-nav-cta {
+      background-color: var(--navy);
+      color: #FFFFFF !important;
+      border-radius: var(--radius-btn);
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 0.55rem 1.15rem;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-nav-cta:hover {
+      background-color: var(--bronze);
+    }
+
+    /* Secciones */
+    section[id] {
+      scroll-margin-top: var(--nav-height);
+    }
+
+    .hero-section {
+      min-height: calc(100vh - var(--nav-height));
+      display: flex;
+      align-items: center;
+      background-color: var(--bg-primary);
+      padding: 2.5rem 0;
+    }
+
+    .hero-title {
+      font-size: clamp(2.8rem, 5.2vw, 4.5rem);
+      font-weight: 700;
+      line-height: 1.06;
+      color: var(--navy);
+    }
+
+    .hero-lead {
+      font-size: clamp(1.12rem, 1.5vw, 1.32rem);
+      color: var(--text-muted);
+      line-height: 1.68;
+      max-width: 600px;
+    }
+
+    .page-section {
+      background-color: var(--bg-primary);
+      padding: 2.25rem 0 2.5rem;
+      min-height: calc(100vh - var(--nav-height));
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .page-section-alt {
+      background-color: var(--bg-secondary);
+    }
+
+    .section-title {
+      font-size: clamp(2.2rem, 3.6vw, 3rem);
+      font-weight: 700;
+      line-height: 1.12;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-divider {
+      width: 56px;
+      height: 2px;
+      background-color: var(--bronze);
+      margin-bottom: 1.25rem;
+    }
+
+    /* Tarjetas y Cajas */
+    .trust-card,
+    .area-card,
+    .step-card,
+    .contact-card {
+      background-color: var(--surface-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-card);
+      box-shadow: 0 8px 24px rgba(27, 38, 59, 0.04);
+    }
+
+    .trust-card {
+      padding: 2rem;
+    }
+
+    .area-card {
+      padding: 1.4rem 1.5rem;
+      height: 100%;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .area-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--bronze);
+      box-shadow: 0 12px 28px rgba(27, 38, 59, 0.08);
+    }
+
+    .area-icon {
+      font-size: 1.5rem;
+      color: var(--bronze);
+      margin-bottom: 0.65rem;
+      display: inline-block;
+    }
+
+    .area-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 0.35rem;
+    }
+
+    .area-text {
+      font-size: 0.96rem;
+      color: var(--text-muted);
+      line-height: 1.52;
+      margin-bottom: 0;
+    }
+
+    .step-card {
+      padding: 1.75rem 1.5rem;
+      height: 100%;
+    }
+
+    .step-num {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: var(--bronze);
+      line-height: 1;
+      margin-bottom: 0.6rem;
+    }
+
+    .contact-card {
+      padding: 2rem;
+    }
+
+    .form-control,
+    .form-select {
+      border-radius: var(--radius-btn);
+      border: 1px solid var(--border-soft);
+      padding: 0.72rem 0.95rem;
+      font-size: 1rem;
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+    }
+
+    .form-control:focus,
+    .form-select:focus {
+      border-color: var(--bronze);
+      box-shadow: 0 0 0 0.2rem rgba(176, 141, 87, 0.2);
+      background-color: #FFFFFF;
+    }
+
+    .section-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-top: 1.75rem;
+    }
+
+    /* Botón flotante de WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background-color: #25D366;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      text-decoration: none;
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.38);
+      z-index: 1040;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .whatsapp-float:hover {
+      color: #FFFFFF;
+      transform: scale(1.07);
+      box-shadow: 0 10px 26px rgba(37, 211, 102, 0.5);
+    }
+
+    footer {
+      background-color: var(--navy);
+      color: rgba(255, 255, 255, 0.82);
+      padding: 2rem 0;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 991.98px) {
+      .hero-section,
+      .page-section {
+        min-height: auto;
+        padding: 3rem 0;
+      }
+
+      .site-nav {
+        height: auto;
+        padding-top: 0.65rem;
+        padding-bottom: 0.65rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Barra de Navegación -->
+  <nav class="navbar navbar-expand-lg sticky-top site-nav">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 text-decoration-none" href="#inicio">
+        <!-- Isotipo Minimalista Balanza de la Ley -->
+        <svg width="34" height="34" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <line x1="20" y1="6" x2="20" y2="33" stroke="#1B263B" stroke-width="2" stroke-linecap="round"/>
+          <line x1="12" y1="33" x2="28" y2="33" stroke="#1B263B" stroke-width="2" stroke-linecap="round"/>
+          <line x1="8" y1="12" x2="32" y2="12" stroke="#B08D57" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="20" cy="6" r="2" fill="#B08D57"/>
+          <path d="M8 12L4 21C4 23.2091 5.79086 25 8 25C10.2091 25 12 23.2091 12 21L8 12Z" stroke="#1B263B" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M32 12L28 21C28 23.2091 29.7909 25 32 25C34.2091 25 36 23.2091 36 21L32 12Z" stroke="#1B263B" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-title">Abogado en Pichilemu</span>
+      </a>
+
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Menú de navegación">
+        <i class="bi bi-list fs-2" style="color: var(--navy);"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1 mt-3 mt-lg-0">
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="#enfoque">Enfoque</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="#areas">Áreas</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="#proceso">Proceso</a></li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <a class="btn btn-nav-cta" href="#contacto">Agendar Consulta</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 1. Inicio (Hero) -->
+  <section id="inicio" class="hero-section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <h1 class="hero-title mb-4">
+            Defensa firme, criterio humano y respaldo legal en Pichilemu.
+          </h1>
+          <p class="hero-lead mb-4">
+            Representación directa en causas penales, familia, casos humanos y protección de tu patrimonio. Atención confidencial, clara y sin intermediarios.
+          </p>
+
+          <div class="row g-3 mb-4 pt-1">
+            <div class="col-sm-4">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-shield-check fs-4" style="color: var(--bronze);"></i>
+                <span class="fw-semibold" style="font-size: 0.96rem; color: var(--navy);">Defensa Penal y Familia</span>
+              </div>
+            </div>
+            <div class="col-sm-4">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-lock fs-4" style="color: var(--bronze);"></i>
+                <span class="fw-semibold" style="font-size: 0.96rem; color: var(--navy);">Atención Directa y Reserva</span>
+              </div>
+            </div>
+            <div class="col-sm-4">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-geo-alt fs-4" style="color: var(--bronze);"></i>
+                <span class="fw-semibold" style="font-size: 0.96rem; color: var(--navy);">Presencial y Online</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-actions mt-4">
+            <a href="#contacto" class="btn btn-primary-navy">
+              <i class="bi bi-calendar-check me-2"></i>Agendar Consulta
+            </a>
+            <a href="#enfoque" class="btn btn-outline-navy">
+              Siguiente Sección <i class="bi bi-arrow-down ms-1"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="trust-card text-center">
+            <svg class="mb-3" width="52" height="52" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <line x1="20" y1="6" x2="20" y2="33" stroke="#1B263B" stroke-width="1.8" stroke-linecap="round"/>
+              <line x1="12" y1="33" x2="28" y2="33" stroke="#1B263B" stroke-width="1.8" stroke-linecap="round"/>
+              <line x1="8" y1="12" x2="32" y2="12" stroke="#B08D57" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="20" cy="6" r="2" fill="#B08D57"/>
+              <path d="M8 12L4 21C4 23.2091 5.79086 25 8 25C10.2091 25 12 23.2091 12 21L8 12Z" stroke="#1B263B" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M32 12L28 21C28 23.2091 29.7909 25 32 25C34.2091 25 36 23.2091 36 21L32 12Z" stroke="#1B263B" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+            <h2 class="h3 fw-bold mb-2">Asesoría Jurídica Integral</h2>
+            <p style="color: var(--text-muted); font-size: 1rem;" class="mb-4">
+              Cercanía real en Pichilemu y la Provincia de Cardenal Caro. Te explicamos cada etapa en lenguaje simple.
+            </p>
+            <div class="d-grid gap-2">
+              <a href="https://wa.me/56900000000?text=Hola,%20necesito%20agendar%20una%20consulta%20legal%20en%20Pichilemu." target="_blank" rel="noopener noreferrer" class="btn btn-outline-navy w-100">
+                <i class="bi bi-whatsapp me-2"></i>Escribir por WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Enfoque -->
+  <section id="enfoque" class="page-section page-section-alt">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <h2 class="section-title">Un enfoque cercano, estratégico y transparente</h2>
+          <div class="section-divider"></div>
+          <p class="mb-3" style="color: var(--text-main);">
+            Detrás de cada causa hay personas, familias o proyectos que merecen ser escuchados con respeto y defendidos con rigor técnico.
+          </p>
+          <p class="mb-0" style="color: var(--text-muted);">
+            Evaluamos tu caso con honestidad desde el primer día: te indicamos riesgos reales, opciones viables y los pasos exactos para avanzar con tranquilidad.
+          </p>
+
+          <div class="section-actions">
+            <a href="#contacto" class="btn btn-primary-navy"> <i class="bi bi-calendar-check me-2"></i> Agendar Consulta</a>
+            <a href="#areas" class="btn btn-outline-navy">Ver Áreas <i class="bi bi-arrow-down ms-1"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="trust-card">
+            <div class="d-flex gap-3 mb-4">
+              <i class="bi bi-chat-square-text fs-3" style="color: var(--bronze);"></i>
+              <div>
+                <h3 class="h4 fw-bold mb-1">Lenguaje claro y directo</h3>
+                <p class="mb-0" style="font-size: 0.98rem; color: var(--text-muted);">Sin tecnicismos innecesarios. Siempre sabrás en qué estado está tu gestión.</p>
+              </div>
+            </div>
+            <div class="d-flex gap-3 mb-4">
+              <i class="bi bi-shield-lock fs-3" style="color: var(--bronze);"></i>
+              <div>
+                <h3 class="h4 fw-bold mb-1">Absoluta confidencialidad</h3>
+                <p class="mb-0" style="font-size: 0.98rem; color: var(--text-muted);">Tu información y antecedentes son tratados bajo estricto secreto profesional.</p>
+              </div>
+            </div>
+            <div class="d-flex gap-3">
+              <i class="bi bi-person-check fs-3" style="color: var(--bronze);"></i>
+              <div>
+                <h3 class="h4 fw-bold mb-1">Atención personalizada</h3>
+                <p class="mb-0" style="font-size: 0.98rem; color: var(--text-muted);">Seguimiento directo de principio a fin, tanto presencial en Pichilemu como online.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Áreas de Práctica -->
+  <section id="areas" class="page-section">
+    <div class="container">
+      <div class="mb-4">
+        <h2 class="section-title">Áreas de Práctica</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-md-6 col-lg-4">
+          <div class="area-card">
+            <i class="bi bi-shield-exclamation area-icon"></i>
+            <h3 class="area-title">Defensa Penal y Penalista</h3>
+            <p class="area-text">Defensa en audiencias, formalizaciones, juicios orales y asesoría urgente para imputados o víctimas.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="area-card">
+            <i class="bi bi-people area-icon"></i>
+            <h3 class="area-title">Derecho de Familia y Casos Humanos</h3>
+            <p class="area-text">Alimentos, cuidado personal, visitas, divorcios y acompañamiento sensible en conflictos familiares.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="area-card">
+            <i class="bi bi-heart-pulse area-icon"></i>
+            <h3 class="area-title">Defensa de Personas</h3>
+            <p class="area-text">Protección de derechos fundamentales, recursos de protección, amparo y resguardo frente a abusos.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="area-card">
+            <i class="bi bi-house-door area-icon"></i>
+            <h3 class="area-title">Derecho Inmobiliario</h3>
+            <p class="area-text">Estudio de títulos, compraventas, promesas, arriendos y regularización de propiedades en la zona.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="area-card">
+            <i class="bi bi-file-earmark-text area-icon"></i>
+            <h3 class="area-title">Derecho Civil</h3>
+            <p class="area-text">Contratos, herencias, posesiones efectivas, cobro de deudas, indemnizaciones y juicios civiles.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="area-card">
+            <i class="bi bi-briefcase area-icon"></i>
+            <h3 class="area-title">Derecho Comercial</h3>
+            <p class="area-text">Constitución de sociedades, contratos comerciales y asesoría preventiva para pymes y emprendedores.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-actions">
+        <a href="#contacto" class="btn btn-primary-navy"> <i class="bi bi-calendar-check me-2"></i>Agendar Consulta</a>
+        <a href="#proceso" class="btn btn-outline-navy">Ver Proceso <i class="bi bi-arrow-down ms-1"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Proceso -->
+  <section id="proceso" class="page-section page-section-alt">
+    <div class="container">
+      <div class="mb-4">
+        <h2 class="section-title">Cómo Trabajamos</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h3 class="h4 fw-bold mb-2">Evaluación Inicial</h3>
+            <p class="mb-0" style="font-size: 0.98rem; color: var(--text-muted);">
+              Revisamos tu caso en reunión presencial o videollamada para entregarte una opinión honesta y clara.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h3 class="h4 fw-bold mb-2">Estrategia Legal</h3>
+            <p class="mb-0" style="font-size: 0.98rem; color: var(--text-muted);">
+              Definimos los pasos concretos, plazos estimados y honorarios transparentes antes de iniciar cualquier gestión.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h3 class="h4 fw-bold mb-2">Representación Activa</h3>
+            <p class="mb-0" style="font-size: 0.98rem; color: var(--text-muted);">
+              Defendemos tus intereses con seguimiento continuo e informes claros en cada avance de tu causa.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-actions">
+        <a href="#contacto" class="btn btn-primary-navy"> <i class="bi bi-calendar-check me-2"></i>Agendar Consulta</a>
+        <a href="#inicio" class="btn btn-outline-navy">Volver al Inicio <i class="bi bi-arrow-up ms-1"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Contacto -->
+  <section id="contacto" class="page-section">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-5">
+          <h2 class="section-title">Agendar Consulta</h2>
+          <div class="section-divider"></div>
+          <p class="mb-4" style="color: var(--text-muted);">
+            Cuéntanos brevemente tu situación para coordinar una reunión confidencial presencial en Pichilemu u online.
+          </p>
+
+          <div class="d-flex flex-column gap-3 mb-4">
+            <div class="d-flex align-items-center gap-3">
+              <i class="bi bi-geo-alt fs-4" style="color: var(--bronze);"></i>
+              <span>Pichilemu, Región de O'Higgins</span>
+            </div>
+            <div class="d-flex align-items-center gap-3">
+              <i class="bi bi-whatsapp fs-4" style="color: var(--bronze);"></i>
+              <span>+56 9 0000 0000</span>
+            </div>
+            <div class="d-flex align-items-center gap-3">
+              <i class="bi bi-envelope fs-4" style="color: var(--bronze);"></i>
+              <span>contacto@abogadoenpichilemu.cl</span>
+            </div>
+          </div>
+
+          <div class="section-actions mt-0">
+            <a href="https://wa.me/56900000000?text=Hola,%20quisiera%20agendar%20una%20consulta%20legal." target="_blank" rel="noopener noreferrer" class="btn btn-primary-navy">
+              <i class="bi bi-whatsapp me-2"></i>WhatsApp Directo
+            </a>
+            <a href="#inicio" class="btn btn-outline-navy">
+              Volver al Inicio <i class="bi bi-arrow-up ms-1"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="contact-card">
+            <form id="contactForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="nombre" class="form-label fw-semibold" style="font-size: 0.95rem;">Nombre completo</label>
+                  <input type="text" class="form-control" id="nombre" placeholder="Tu nombre" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="telefono" class="form-label fw-semibold" style="font-size: 0.95rem;">Teléfono / WhatsApp</label>
+                  <input type="tel" class="form-control" id="telefono" placeholder="+56 9 ..." required>
+                </div>
+                <div class="col-12">
+                  <label for="area" class="form-label fw-semibold" style="font-size: 0.95rem;">Área de consulta</label>
+                  <select class="form-select" id="area" required>
+                    <option value="Defensa Penal y Penalista">Defensa Penal y Penalista</option>
+                    <option value="Derecho de Familia y Casos Humanos">Derecho de Familia y Casos Humanos</option>
+                    <option value="Defensa de Personas">Defensa de Personas</option>
+                    <option value="Derecho Inmobiliario">Derecho Inmobiliario</option>
+                    <option value="Derecho Civil">Derecho Civil</option>
+                    <option value="Derecho Comercial">Derecho Comercial</option>
+                    <option value="Otra consulta legal">Otra consulta legal</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="mensaje" class="form-label fw-semibold" style="font-size: 0.95rem;">Breve resumen</label>
+                  <textarea class="form-control" id="mensaje" rows="3" placeholder="Cuéntanos brevemente en qué te podemos ayudar..." required></textarea>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-primary-navy w-100">
+                    <i class="bi bi-send me-2"></i>Enviar consulta por WhatsApp
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-2 text-center text-md-start">
+      <div class="d-flex align-items-center gap-2">
+        <svg width="26" height="26" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <line x1="20" y1="6" x2="20" y2="33" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+          <line x1="12" y1="33" x2="28" y2="33" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+          <line x1="8" y1="12" x2="32" y2="12" stroke="#B08D57" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="20" cy="6" r="2" fill="#B08D57"/>
+          <path d="M8 12L4 21C4 23.2091 5.79086 25 8 25C10.2091 25 12 23.2091 12 21L8 12Z" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M32 12L28 21C28 23.2091 29.7909 25 32 25C34.2091 25 36 23.2091 36 21L32 12Z" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>
+        <span class="font-serif fw-bold fs-5 text-white">Abogado en Pichilemu</span>
+      </div>
+      <div>© Abogado en Pichilemu. Todos los derechos reservados.</div>
+    </div>
+  </footer>
+
+  <!-- Botón Flotante de WhatsApp -->
+  <a href="https://wa.me/56900000000?text=Hola,%20necesito%20asesor%C3%ADa%20legal%20en%20Pichilemu." target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Contactar por WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Envío del formulario directo a WhatsApp
+    document.getElementById('contactForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const telefono = document.getElementById('telefono').value.trim();
+      const area = document.getElementById('area').value;
+      const mensaje = document.getElementById('mensaje').value.trim();
+
+      const texto = `Hola, soy ${nombre} (${telefono}). Quisiera agendar una consulta por: ${area}. Detalle: ${mensaje}`;
+      const url = `https://wa.me/56900000000?text=${encodeURIComponent(texto)}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+    });
+
+    // Cerrar menú móvil al hacer clic en un enlace
+    document.querySelectorAll('#mainNavbar .nav-link, #mainNavbar .btn-nav-cta').forEach(link => {
+      link.addEventListener('click', () => {
+        const navCollapse = document.getElementById('mainNavbar');
+        if (navCollapse.classList.contains('show')) {
+          bootstrap.Collapse.getOrCreateInstance(navCollapse).hide();
+        }
+      });
+    });
+  </script>
+  <!-- Schema.org (Datos Estructurados para Google) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LegalService",
+      "name": "Abogado en Pichilemu",
+      "url": "https://abogadoenpichilemu.cl/",
+      "image": "https://abogadoenpichilemu.cl/og-abogado-pichilemu.jpg",
+      "email": "contacto@abogadoenpichilemu.cl",
+      "telephone": "+56900000000",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Pichilemu",
+        "addressRegion": "Región de O'Higgins",
+        "addressCountry": "CL"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -34.3875,
+        "longitude": -72.0028
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Pichilemu" },
+        { "@type": "AdministrativeArea", "name": "Provincia de Cardenal Caro" },
+        { "@type": "AdministrativeArea", "name": "Región de O'Higgins" }
+      ],
+      "serviceType": [
+        "Defensa Penal",
+        "Derecho de Familia",
+        "Defensa de Personas",
+        "Derecho Inmobiliario",
+        "Derecho Civil",
+        "Derecho Comercial"
+      ],
+      "availableLanguage": ["es"]
+    }
+  </script>
+</body>
+</html>
